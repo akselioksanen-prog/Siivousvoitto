@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Aptos", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --color-ink: #12333b;
+  --color-deep: #0a242b;
+  --color-mist: #eff6f4;
+  --color-sage: #d7e9e1;
+  --color-lime: #d9ec73;
+  --color-sun: #d7e9e1;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-mist text-ink antialiased; }
+* { @apply border-ink/10; }
+::selection { @apply bg-lime text-deep; }
